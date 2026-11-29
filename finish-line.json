@@ -3,11 +3,11 @@
         "name": "True North Finish-Line Autopilot",
         "version": "0.3.1",
         "mode": "current_status",
-        "generated_at_utc": "2026-11-29T00:30:40+00:00",
+        "generated_at_utc": "2026-11-29T06:33:22+00:00",
         "host": "audit.truenorthsos.com",
         "public_safe": true,
         "sealed_reference": "Controlled Alpha Release Seal 2026-08-29T11:33:53Z",
-        "fingerprint": "2d72d1f2ea6dd6d50b691ae3192b80aac03f7cb1112e43c41d283d6aeac22912"
+        "fingerprint": "02ea9f5573e029820aa17a07147397ca844bb8b178229a31498444427d498e21"
     },
     "site": {
         "name": "True North by Life SOS",
@@ -368,26 +368,26 @@
             "http_code": 200,
             "location": "",
             "error": null,
-            "response_ms": 428
+            "response_ms": 382
         },
         "tribe_anonymous": {
             "http_code": 302,
             "location": "https://audit.truenorthsos.com/wp-login.php?redirect_to=https%3A%2F%2Faudit.truenorthsos.com%2Ftribe-network%2F",
             "error": null,
-            "response_ms": 244
+            "response_ms": 303
         },
         "life_sos": {
             "http_code": 200,
             "error": null,
-            "response_ms": 359,
+            "response_ms": 262,
             "marker_detected": true
         }
     },
     "home": {
         "http_code": 200,
         "error": null,
-        "response_ms": 408,
-        "html_sha256": "d9f25a5973a136befe4c49da23faa1489e8f97ff67546edd891b947535a513ed",
+        "response_ms": 381,
+        "html_sha256": "40b86c8623e8fe0f2fc7f0c51272132e4ef8a3b9d37c91390036fd79bce2b837",
         "html_bytes": 152620,
         "raw_theme_placeholders": [],
         "newsletter_form_detected": false,
@@ -457,8 +457,8 @@
             "operations": "5782e1f64d183deeb71c865f4af5e872ad43a0e4075a2307233bb6e445df9c82",
             "commercial": "91e19a6dbea12f563c2c78826555a449058c611c7beb756e8e53066ede41a831",
             "founding": "73f49379e17659725723a9d1f8a8d55de63bd9ae0963422bb39627a4151f27c0",
-            "routes": "ffc02ac7ea2de9e2a8779a2f4d42c5ada783c24a6bb17281493a4dd3566b3632",
-            "home": "e4c786ca5a443c16d9d8dc830fd3c3054e1213f119010b9acc0a2de56839ef6e"
+            "routes": "a1a24663407eda40ac6477146314a725ad3f014aca05917da1a997325dac133b",
+            "home": "87b7648af3854e6454b8d6e8ecdec0ade89cc630be1c18dfe2992128021b3a28"
         }
     },
     "privacy_exclusions": [
